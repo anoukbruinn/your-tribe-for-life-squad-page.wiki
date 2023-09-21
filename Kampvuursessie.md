@@ -1,4 +1,4 @@
-### woensdag 20 september
+### Woensdag 20 september
 
 Vandaag hebben wij een kampvuursessie gehouden over de afgelopen periode, hierin hebben we meerdere punten besproken. De punten die wij hebben besproken zijn:
 
